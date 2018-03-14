@@ -6,6 +6,7 @@ Welcome to the bomberman_omega wiki!
 3. Keith Bryan Ling Song Sheng 100073756
 4. Chong Juang Yi 4333853
 5. Damon Koo Ka Poh 100076771
+
 **Title of the game:** Bomberman_Omega
 ## Overview of the gameplay
 
