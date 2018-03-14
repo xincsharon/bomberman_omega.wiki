@@ -8,6 +8,7 @@ Welcome to the bomberman_omega wiki!
 5. Damon Koo Ka Poh 100076771
 
 **Title of the game:** Bomberman_Omega
+
 Bomberman Omega is a web game made based on JavaScript language. It is a 2D single player survival game where the player is placed in a space with multiple enemies spawned. The player will have to survive by avoiding collision with enemies and eliminate them through detonating bombs. The targeted platform for this game is PC. The audio style for this game is similar to the video games dated back in 1980s and 1990s.
 ## Overview of the gameplay
 
