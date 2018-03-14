@@ -17,3 +17,24 @@ Welcome to the bomberman_omega wiki!
 ## Gameplay
 
 ## Assets
+* bomb.js
+* bomber.js
+* cloud.js
+* enemy.js
+* engine.js
+* explosion.js
+* index.html
+* libraries
+   * p5.dom.js
+   * p5.js
+   * p5.sound.js
+* res
+   * fonts
+      * ArchivoBlack.otf
+   * images
+      * explosion.png
+   * music
+      * bomberman.mp3
+      * explode.mp3
+* styles
+   * style.css
