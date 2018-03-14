@@ -15,6 +15,29 @@ Bomberman Omega is a web game made based on JavaScript language. It is a 2D sing
 ## Game screens and flow
 
 ## User Interface
+### Splash Screen
+![](wiki/screenshots/splashscreen.png)
+This is the starting screen the player will see. A set of instructions is shown at the bottom to guide the player on how to play the game. On the top left corner of the screen will show the amount of enemies and life remaining.
+
+### Enemies with simple AI
+![](wiki/screenshots/chasing.png)
+When the player starts moving and gets within the the range of the enemies, they will chase him.
+
+### Plant the bomb
+![](wiki/screenshots/bomb.png)
+By pressing the SPACEBAR or 'J', the player will plant the bomb at its current position awaiting for close enemies.
+
+### Detonate the bomb
+![](wiki/screenshots/detonate.png)
+By pressing on 'C' or 'K', the player will be able to detonate the bomb - killing the enemies within the radius of the bomb.
+
+### Player life
+![](wiki/screenshots/bigger.png)
+If the player gets hit by the enemies, the life count will decrease and the player size will increase.
+
+### Game Over
+![](wiki/screenshots/gameover.png)
+Once the player lost all 3 lives, the highest level reached will be displayed.
 
 ## Gameplay
 
