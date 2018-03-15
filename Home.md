@@ -42,6 +42,7 @@ If the player gets hit by the enemies, the life count will decrease and the play
 Once the player lost all 3 lives, the highest level reached will be displayed.
 
 ## Gameplay
+The rules of the game is player can use WASD or arrow keys to move their avatar around the map. Then, player can press SPACEBAR or J keys to plant the bomb, to detonate the bomb player can press C or K keys. Next, in order to move to the next level, player need to destroy or eliminate all the enemies. Besides, if player run over enemies, they will get suffer losing one life, or they will also lost their life, if they touched the bomb that they detonates. Secondly, what would be needed for the game is obstacle, power up items and different type of enemies, other than that, we will also need to improve design of games by changing the UI of games with adding proper image of enemies and avatar. Finally, we also want to implements more music for player to choose or they could mute the game. In addition, we also want to add in the effect or different background when player life is less than three, just to remind player that, they are running out of life.
 
 ## Assets
 * bomb.js
