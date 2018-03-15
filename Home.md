@@ -13,7 +13,7 @@ Bomberman Omega is a web game made based on JavaScript language. It is a 2D sing
 ## Overview of the gameplay
 
 ## Game screens and flow
-![Game Screen and Flow flowchart](wiki/screenshots/Game_Screen_And_Flow.png)
+![](wiki/screenshots/Game_Screen_And_Flow.png)
 This is how the flow of the game works. The player is first greeted by the game with the splash screen. Players start the game by pressing any of the control keys that are shown in the instructions at the bottom of the screen. Then, when players lose their lives, the Game Over screen will show. To restart the game, players are prompt to press Enter key to restart.
 
 ## User Interface
