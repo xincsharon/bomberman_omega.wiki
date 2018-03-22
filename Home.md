@@ -51,18 +51,19 @@ Once the player lost all 3 lives, the highest level reached will be displayed.
 The rules of the game is player can use WASD or arrow keys to move their avatar around the map. Then, player can press SPACEBAR or J keys to plant the bomb, to detonate the bomb player can press C or K keys. Next, in order to move to the next level, player need to destroy or eliminate all the enemies. Besides, if player run over enemies, they will get suffer losing one life, or they will also lost their life, if they touched the bomb that they detonates. Secondly, what would be needed for the game is obstacle, power up items and different type of enemies, other than that, we will also need to improve design of games by changing the UI of games with adding proper image of enemies and avatar. Finally, we also want to implements more music for player to choose or they could mute the game. In addition, we also want to add in the effect or different background when player life is less than three, just to remind player that, they are running out of life.
 
 ## Assets
-* bomb.js
-* bomber.js
-* cloud.js
-* enemy.js
-* engine.js
-* explosion.js
-* index.html
+* bomb.js //Creates the bomb and how the bomb will function
+* bomber.js //Create the player and what the player can do
+* cloud.js //Creates cloud effect in the background of the game
+* enemy.js //Creates enemies and the mechanics of the enemy
+* engine.js //Puts together all the mechanics of the game to co-function together (back-end)
+* explosion.js //Creates the explosion radius and effect from the bomb
+* index.html //The main file the browser will open which links to all the other files needed for the game to work
 * libraries
-   * p5.dom.js
-   * p5.js
-   * p5.sound.js
-* res
+   * p5.dom.js //Contains a list of built-in functions to be used in the creation of the game
+   * p5.js //Contains a list of built-in functions to be used in the creation of the game
+   * p5.sound.js //Contains a list of built-in sound functions to be used in the creation of the game
+
+* res //External resources to contribute to the design of the game
    * fonts
       * ArchivoBlack.otf
    * images
@@ -71,4 +72,4 @@ The rules of the game is player can use WASD or arrow keys to move their avatar 
       * bomberman.mp3
       * explode.mp3
 * styles
-   * style.css
+   * style.css //A list of CSS codes to design the interface design (front-end) of the game
