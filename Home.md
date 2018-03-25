@@ -73,3 +73,17 @@ The rules of the game is player can use WASD or arrow keys to move their avatar 
       * explode.mp3
 * styles
    * style.css //A list of CSS codes to design the interface design (front-end) of the game
+
+## List of Functional Issues
+
+1. Enemy spawn on player - when it finish a level and proceed to the next level, it will have some chance that enemy spawn on the centre which is the spawn position of bomber. This cause the bomber to lose a life when the next level start.
+
+2. The level number is not at the right position - At the Game over screen, it the word GAME OVER, Your reach level 1, the number of level is not at the right position.
+
+![](wiki/screenshots/gameoverposition.png)
+
+3.Resolution - The size of the game screen have some problem on different resolution of monitor screen.
+
+![](wiki/screenshots/resolutionproblem.png)
+
+
