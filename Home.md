@@ -80,10 +80,10 @@ The rules of the game is player can use WASD or arrow keys to move their avatar 
 
 2. The level number is not at the right position - At the Game over screen, it the word GAME OVER, Your reach level 1, the number of level is not at the right position.
 
-![](wiki/screenshots/gameoverposition.png)
+![](wiki/screenshots/gameoverlevelproblem.png)
 
 3.Resolution - The size of the game screen have some problem on different resolution of monitor screen.
 
 ![](wiki/screenshots/resolutionproblem.png)
-
+![](wiki/screenshots/resolutionproblem2.png)
 
